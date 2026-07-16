@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" hidden>
+    
+    <div class="app-wrapper">
+        <nav class="navbar">
+            <div class="logo">My<span>Port</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <label for="theme-toggle" class="theme-btn">
+                <i class="fa-solid fa-circle-half-stroke"></i> Toggle Theme
+            </label>
+        </nav>
+
+        <div class="container">
+            <div class="resume-header">
+                <h2>My Resume</h2>
+                <!-- Download Button (Requirement p) -->
+                <a href="assets/resume.pdf" download class="btn download-btn"><i class="fa-solid fa-download"></i> Download CV</a>
+            </div>
+
+            <!-- Timeline Section (Requirement q) -->
+            <h3>Experience Timeline</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>Front-End Developer Intern</h4>
+                    <p>Tech Corp | 2024 - Present</p>
+                    <p>Working on UI components using pure HTML and CSS.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>IT Student</h4>
+                    <p>NCIT College | 2022 - Present</p>
+                    <p>Studying core web technologies and software engineering.</p>
+                </div>
+            </div>
+
+            <!-- CSS Table (Requirement c) -->
+            <h3>Education Qualifications</h3>
+            <table class="css-table">
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>GPA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor in IT</td>
+                        <td>NCIT College</td>
+                        <td>2022-2026</td>
+                        <td>3.8</td>
+                    </tr>
+                    <tr>
+                        <td>High School</td>
+                        <td>Science Academy</td>
+                        <td>2020-2022</td>
+                        <td>3.6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

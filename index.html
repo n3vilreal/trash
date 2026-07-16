@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="theme-toggle" hidden>
+    
+    <div class="app-wrapper">
+        <nav class="navbar">
+            <div class="logo">My<span>Port</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <label for="theme-toggle" class="theme-btn">
+                <i class="fa-solid fa-circle-half-stroke fa-spin-hover"></i> Toggle Theme
+            </label>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="slide-in">Hello, I'm <span class="highlight">A Creative Developer</span></h1>
+                <p class="fade-in">Exploring the web with HTML & CSS.</p>
+                <a href="#about-modal" class="btn">Know More About Me</a>
+            </div>
+        </header>
+
+        <section class="skills-section">
+            <h2>My Skills</h2>
+            <div class="skill-container">
+                <div class="skill-name">HTML5</div>
+                <div class="progress-bar"><div class="progress" style="width: 90%;">90%</div></div>
+                
+                <div class="skill-name">CSS3 (Grid/Flexbox)</div>
+                <div class="progress-bar"><div class="progress" style="width: 85%;">85%</div></div>
+            </div>
+        </section>
+
+        <div id="about-modal" class="modal">
+            <div class="modal-content">
+                <a href="#" class="close-btn">&times;</a>
+                <h2>About Me (Requirement l)</h2>
+                <p>I am an IT student passionate about building unique, creative websites without relying heavily on JavaScript frameworks. This modal is built purely with CSS using the <code>:target</code> pseudo-class!</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" hidden>
+    
+    <div class="app-wrapper">
+        <nav class="navbar">
+            <div class="logo">My<span>Port</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <label for="theme-toggle" class="theme-btn">
+                <i class="fa-solid fa-circle-half-stroke"></i> Toggle Theme
+            </label>
+        </nav>
+
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="card">
+                    <i class="fa-brands fa-html5 fa-3x"></i>
+                    <h3>Portfolio Website</h3>
+                    <p>A multi-page portfolio built strictly with HTML and CSS.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-calculator fa-3x"></i>
+                    <h3>CSS Calculator</h3>
+                    <p>A calculator UI styled elegantly using CSS Grid.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-gamepad fa-3x"></i>
+                    <h3>CSS Animation Game</h3>
+                    <p>An interactive experience using hover states and keyframes.</p>
+                </div>
+            </div>
+
+            <!-- Image Gallery (Requirement s) -->
+            <h2>Design Gallery</h2>
+            <div class="gallery">
+                <!-- Replace src with your actual image paths -->
+                <img src="https://via.placeholder.com/300x200" alt="Design 1">
+                <img src="https://via.placeholder.com/300x200" alt="Design 2">
+                <img src="https://via.placeholder.com/300x200" alt="Design 3">
+                <img src="https://via.placeholder.com/300x200" alt="Design 4">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

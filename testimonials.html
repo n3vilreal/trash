@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials & Media</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" hidden>
+    
+    <div class="app-wrapper">
+        <nav class="navbar">
+            <div class="logo">My<span>Port</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimonials.html" class="active">Media</a></li>
+            </ul>
+            <label for="theme-toggle" class="theme-btn">
+                <i class="fa-solid fa-circle-half-stroke"></i> Toggle Theme
+            </label>
+        </nav>
+
+        <div class="container">
+            <!-- Testimonials (Requirement o) -->
+            <h2>What People Say</h2>
+            <blockquote class="testimonial">
+                "An incredibly creative student who always pushes the boundaries of CSS!"
+                <cite>- Simanta Kasaju</cite>
+            </blockquote>
+
+            <!-- Media Section (Requirement k) -->
+            <h2>Media Highlights</h2>
+            
+            <div class="media-container">
+                <div class="media-item">
+                    <h3>Local Audio</h3>
+                    <audio controls>
+                        <!-- Add your local audio file here -->
+                        <source src="assets/sample-audio.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+
+                <div class="media-item">
+                    <h3>Local Video</h3>
+                    <video width="320" height="240" controls>
+                        <!-- Add your local video file here -->
+                        <source src="assets/sample-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="media-item">
+                    <h3>YouTube Video</h3>
+                    <!-- Replace with a real YouTube embed link -->
+                    <iframe width="320" height="240" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
